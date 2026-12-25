@@ -3,7 +3,7 @@
 
     <xacro:property name="PI" value="3.14159" />
 
-    <ros2_control name="RobotSystem" type="system">
+    <ros2_control name="SpotSystem" type="system">
         <hardware>
             <plugin>gazebo_ros2_control/GazeboSystem</plugin>
         </hardware>
