@@ -50,7 +50,7 @@
     <joint name="virtuel_joint" type="fixed">
         <parent link="base_footprint"/>
         <child link="base_link"/>
-        <origin xyz="0.0 0.0 0.275" rpy="0.0 0.0 0.0"/>
+        <origin xyz="0.0 0.0 0.275" rpy="0.0 0.0 ${pi}"/>
     </joint>    
 
 
@@ -83,24 +83,24 @@
     <xacro:schulter prefix="heck_l" />
 
 
-        <!-- Bein body -->
+        <!-- Bein upper_leg -->
     <xacro:macro name="bein" params="prefix">
         <link name="${prefix}_bein_link">
         <visual>
-            <origin xyz="-0.03 0.0 0.0" rpy="0.0 0.0 0.0"/>
+            <origin xyz="0.0 0.0 ${-bein_height}" rpy="0.0 ${-pi/2} 0.0"/>
             <geometry>
                 <box size="${bein_length}  ${bein_width} ${bein_height}"/>
             </geometry>            
             <material name="white"/>
         </visual>
         <collision>
-            <origin xyz="-0.03 0.0 0.0" rpy="0.0 0.0 0.0"/>
+            <origin xyz="0.0 0.0 ${-bein_height}" rpy="0.0 ${-pi/2} 0.0"/>
             <geometry>
                 <box size="${bein_length}  ${bein_width} ${bein_height}"/>
             </geometry>
         </collision>
         <xacro:box_inertia m="0.1" l="${bein_length}" w="${bein_width}" h="${bein_height}"
-                           xyz="0 0 0" rpy="0 0 0"/>
+                           xyz="0.0 0.0 ${-bein_height}" rpy="0.0 ${-pi/2} 0.0"/>
 
     </link>
 
@@ -112,7 +112,7 @@
     <xacro:bein prefix="heck_r" />
     <xacro:bein prefix="heck_l" /> 
 
-        <!-- Fuss body -->
+        <!-- Fuss lower leg -->
     <xacro:macro name="fuss" params="prefix">
         <link name="${prefix}_fuss_link">
         <visual>
@@ -192,16 +192,16 @@
         <parent link="front_r_schulter_link"/>
         <child link="front_r_bein_link"/>
         <axis xyz="0 -1 0"/>
-        <limit lower="${-pi/4}" upper="${pi/4}" velocity="50.0" effort="1000.0"/>
-        <origin xyz="0.0 ${shoulder_width/2 + bein_width/2 + 0.003} -0.01" rpy="0 ${-pi/2} 0"/> 
+        <limit lower="${-pi}" upper="${pi}" velocity="50.0" effort="1000.0"/>
+        <origin xyz="0.0 ${shoulder_width/2 + bein_width/2 + 0.003} -0.01" rpy="0 0 0"/> 
     </joint>
 
     <joint name="rf_lower_leg" type="revolute">
         <parent link="front_r_bein_link"/>
         <child link="front_r_fuss_link"/>
         <axis xyz="0 1 0"/>
-        <limit lower="${-pi/4}" upper="${pi/4}" velocity="50.0" effort="1000.0"/>
-        <origin xyz="-0.107 0.0 0.03" rpy="0 ${-pi/2} 0"/> 
+        <limit lower="${-pi}" upper="${pi}" velocity="50.0" effort="1000.0"/>
+        <origin xyz="-0.107 0.0 0.03" rpy="0 0 0"/> 
     </joint>
 
     <joint name="rf_endpoint" type="fixed">
@@ -229,7 +229,7 @@
         <child link="front_l_bein_link"/>
         <axis xyz="0 -1 0"/>
         <limit lower="${-pi/4}" upper="${pi/4}" velocity="50.0" effort="1000.0"/>
-        <origin xyz="0.0 -${shoulder_width/2 + bein_width/2 + 0.003} -0.01" rpy="0 ${-pi/2} 0"/> 
+        <origin xyz="0.0 -${shoulder_width/2 + bein_width/2 + 0.003} -0.01" rpy="0 0 0"/> 
     </joint>
 
     <joint name="lf_lower_leg" type="revolute">
@@ -237,7 +237,7 @@
         <child link="front_l_fuss_link"/>
         <axis xyz="0 1 0"/>
         <limit lower="${-pi/4}" upper="${pi/4}" velocity="50.0" effort="1000.0"/>
-        <origin xyz="-0.107 0.0 0.03" rpy="0 ${-pi/2} 0"/> 
+        <origin xyz="-0.107 0.0 0.03" rpy="0 0 0"/> 
     </joint>
 
     <joint name="lf_endpoint" type="fixed">
@@ -263,7 +263,7 @@
         <child link="heck_r_bein_link"/>
         <axis xyz="0 -1 0"/>
         <limit lower="${-pi/4}" upper="${pi/4}" velocity="50.0" effort="1000.0"/>
-        <origin xyz="0.0 ${shoulder_width/2 + bein_width/2 + 0.003} -0.01" rpy="0 ${-pi/2} 0"/> 
+        <origin xyz="0.0 ${shoulder_width/2 + bein_width/2 + 0.003} -0.01" rpy="0 0 0"/> 
     </joint>
 
     <joint name="rh_lower_leg" type="revolute">
@@ -271,7 +271,7 @@
         <child link="heck_r_fuss_link"/>
         <axis xyz="0 1 0"/>
         <limit lower="${-pi/4}" upper="${pi/4}" velocity="50.0" effort="1000.0"/>
-        <origin xyz="-0.107 0.0 0.03" rpy="0 ${-pi/2} 0"/> 
+        <origin xyz="-0.107 0.0 0.03" rpy="0 0 0"/> 
     </joint>
 
     <joint name="rh_endpoint" type="fixed">
@@ -297,7 +297,7 @@
         <child link="heck_l_bein_link"/>
         <axis xyz="0 -1 0"/>
         <limit lower="${-pi/4}" upper="${pi/4}" velocity="50.0" effort="1000.0"/>
-        <origin xyz="0.0 -${shoulder_width/2 + bein_width/2 + 0.003} -0.01" rpy="0 ${-pi/2} 0"/> 
+        <origin xyz="0.0 -${shoulder_width/2 + bein_width/2 + 0.003} -0.01" rpy="0 0 0"/> 
     </joint>
 
     <joint name="lh_lower_leg" type="revolute">
@@ -305,7 +305,7 @@
         <child link="heck_l_fuss_link"/>
         <axis xyz="0 1 0"/>
         <limit lower="${-pi/4}" upper="${pi/4}" velocity="50.0" effort="1000.0"/>
-        <origin xyz="-0.107 0.0 0.03" rpy="0 ${-pi/2} 0"/> 
+        <origin xyz="-0.107 0.0 0.03" rpy="0 0 0"/> 
     </joint>
 
     <joint name="lh_endpoint" type="fixed">
@@ -314,7 +314,7 @@
         <origin xyz="0.14 0.0 0.0" rpy="0.0 0.0 0.0"/>
     </joint>
 
-        <!-- TRANSMISSION -->
+        <!-- TRANSMISSION 
     <xacro:macro name="default_transmission" params="number">
         <transmission name="transmission_${number}" >
             <plugin>transmission_interface/SimpleTransmission</plugin>
@@ -341,7 +341,7 @@
     
     <xacro:default_transmission number="9"/>
     <xacro:default_transmission number="10"/>
-    <xacro:default_transmission number="11"/>
+    <xacro:default_transmission number="11"/> -->
 
     
     
