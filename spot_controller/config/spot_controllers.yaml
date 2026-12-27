@@ -12,18 +12,18 @@ controller_manager:
 leg_controller:
   ros__parameters:
     joints:
-      -rf_hip
-      -rf_upper_leg
-      -rf_lower_leg
-      -lf_hip
-      -lf_upper_leg
-      -lf_lower_leg
-      -rh_hip
-      -rh_upper_leg
-      -rh_lower_leg
-      -lh_hip
-      -lh_upper_leg
-      -lh_lower_leg
+      - rf_hip
+      - rf_upper_leg
+      - rf_lower_leg
+      - lf_hip
+      - lf_upper_leg
+      - lf_lower_leg
+      - rh_hip
+      - rh_upper_leg
+      - rh_lower_leg
+      - lh_hip
+      - lh_upper_leg
+      - lh_lower_leg
 
     command_interfaces:
       - position
