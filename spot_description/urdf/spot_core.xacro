@@ -191,7 +191,7 @@
         <child link="front_r_bein_link"/>
         <axis xyz="0 1 0"/>
         <limit lower="${-pi}" upper="${pi}" velocity="50.0" effort="1000.0"/>
-        <origin xyz="0.0 ${shoulder_width/2 + bein_width/2 + 0.003} -0.01" rpy="0 0 0"/> 
+        <origin xyz="0.0 -${shoulder_width/2 + bein_width/2 + 0.003} -0.01" rpy="0 0 0"/> 
     </joint>
 
     <joint name="rf_lower_leg" type="revolute">
@@ -227,7 +227,7 @@
         <child link="front_l_bein_link"/>
         <axis xyz="0 1 0"/>
         <limit lower="${-pi/4}" upper="${pi/4}" velocity="50.0" effort="1000.0"/>
-        <origin xyz="0.0 -${shoulder_width/2 + bein_width/2 + 0.003} -0.01" rpy="0 0 0"/> 
+        <origin xyz="0.0 ${shoulder_width/2 + bein_width/2 + 0.003} -0.01" rpy="0 0 0"/> 
     </joint>
 
     <joint name="lf_lower_leg" type="revolute">
@@ -241,7 +241,7 @@
     <joint name="lf_endpoint" type="fixed">
         <parent link="front_l_fuss_link"/>
         <child link="front_l_fuss_ballen_link"/>
-        <origin xyz="0.14 0.0 0.0" rpy="0.0 0.0 0.0"/>
+        <origin xyz="0.0 0.0 -0.14" rpy="0.0 0.0 0.0"/>
     </joint>
 
 
@@ -251,7 +251,7 @@
     <joint name="rh_hip" type="revolute">
         <parent link="base_link"/>
         <child link="heck_r_schulter_link"/>
-        <axis xyz="-1 0 0"/>
+        <axis xyz="1 0 0"/>
         <limit lower="${-pi/4}" upper="${pi/4}" velocity="50.0" effort="1000.0"/>
         <origin xyz="-0.135 -0.045 ${body_width/2}" rpy="0 0 0"/>
     </joint>
@@ -261,7 +261,7 @@
         <child link="heck_r_bein_link"/>
         <axis xyz="0 1 0"/>
         <limit lower="${-pi/4}" upper="${pi/4}" velocity="50.0" effort="1000.0"/>
-        <origin xyz="0.0 ${shoulder_width/2 + bein_width/2 + 0.003} -0.01" rpy="0 0 0"/> 
+        <origin xyz="0.0 -${shoulder_width/2 + bein_width/2 + 0.003} -0.01" rpy="0 0 0"/> 
     </joint>
 
     <joint name="rh_lower_leg" type="revolute">
@@ -275,7 +275,7 @@
     <joint name="rh_endpoint" type="fixed">
         <parent link="heck_r_fuss_link"/>
         <child link="heck_r_fuss_ballen_link"/>
-        <origin xyz="0.14 0.0 0.0" rpy="0.0 0.0 0.0"/>
+        <origin xyz="0.0 0.0 -0.14" rpy="0.0 0.0 0.0"/>
     </joint>
 
 
@@ -293,9 +293,9 @@
     <joint name="lh_upper_leg" type="revolute">
         <parent link="heck_l_schulter_link"/>
         <child link="heck_l_bein_link"/>
-        <axis xyz="0 -1 0"/>
+        <axis xyz="0 1 0"/>
         <limit lower="${-pi/4}" upper="${pi/4}" velocity="50.0" effort="1000.0"/>
-        <origin xyz="0.0 -${shoulder_width/2 + bein_width/2 + 0.003} -0.01" rpy="0 0 0"/> 
+        <origin xyz="0.0 ${shoulder_width/2 + bein_width/2 + 0.003} -0.01" rpy="0 0 0"/> 
     </joint>
 
     <joint name="lh_lower_leg" type="revolute">
@@ -309,7 +309,7 @@
     <joint name="lh_endpoint" type="fixed">
         <parent link="heck_l_fuss_link"/>
         <child link="heck_l_fuss_ballen_link"/>
-        <origin xyz="0.14 0.0 0.0" rpy="0.0 0.0 0.0"/>
+        <origin xyz="0.0 0.0 -0.14" rpy="0.0 0.0 0.0"/>
     </joint>
 
         <!-- TRANSMISSION 
