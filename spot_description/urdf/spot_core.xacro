@@ -226,7 +226,7 @@
         <parent link="front_l_schulter_link"/>
         <child link="front_l_bein_link"/>
         <axis xyz="0 1 0"/>
-        <limit lower="${-pi/4}" upper="${pi/4}" velocity="50.0" effort="1000.0"/>
+        <limit lower="${-pi}" upper="${pi}" velocity="50.0" effort="1000.0"/>
         <origin xyz="0.0 ${shoulder_width/2 + bein_width/2 + 0.003} -0.01" rpy="0 0 0"/> 
     </joint>
 
@@ -234,7 +234,7 @@
         <parent link="front_l_bein_link"/>
         <child link="front_l_fuss_link"/>
         <axis xyz="0 1 0"/>
-        <limit lower="${-pi/4}" upper="${pi/4}" velocity="50.0" effort="1000.0"/>
+        <limit lower="${-pi}" upper="${pi}" velocity="50.0" effort="1000.0"/>
         <origin xyz="0.0 0.0 -0.107" rpy="0 0 0"/> 
     </joint>
 
@@ -252,7 +252,7 @@
         <parent link="base_link"/>
         <child link="heck_r_schulter_link"/>
         <axis xyz="1 0 0"/>
-        <limit lower="${-pi/4}" upper="${pi/4}" velocity="50.0" effort="1000.0"/>
+        <limit lower="${-pi}" upper="${pi}" velocity="50.0" effort="1000.0"/>
         <origin xyz="-0.135 -0.045 ${body_width/2}" rpy="0 0 0"/>
     </joint>
 
@@ -260,7 +260,7 @@
         <parent link="heck_r_schulter_link"/>
         <child link="heck_r_bein_link"/>
         <axis xyz="0 1 0"/>
-        <limit lower="${-pi/4}" upper="${pi/4}" velocity="50.0" effort="1000.0"/>
+        <limit lower="${-pi}" upper="${pi}" velocity="50.0" effort="1000.0"/>
         <origin xyz="0.0 -${shoulder_width/2 + bein_width/2 + 0.003} -0.01" rpy="0 0 0"/> 
     </joint>
 
@@ -268,7 +268,7 @@
         <parent link="heck_r_bein_link"/>
         <child link="heck_r_fuss_link"/>
         <axis xyz="0 1 0"/>
-        <limit lower="${-pi/4}" upper="${pi/4}" velocity="50.0" effort="1000.0"/>
+        <limit lower="${-pi}" upper="${pi}" velocity="50.0" effort="1000.0"/>
         <origin xyz="0.0 0.0 -0.107" rpy="0 0 0"/> 
     </joint>
 
@@ -294,7 +294,7 @@
         <parent link="heck_l_schulter_link"/>
         <child link="heck_l_bein_link"/>
         <axis xyz="0 1 0"/>
-        <limit lower="${-pi/4}" upper="${pi/4}" velocity="50.0" effort="1000.0"/>
+        <limit lower="${-pi}" upper="${pi}" velocity="50.0" effort="1000.0"/>
         <origin xyz="0.0 ${shoulder_width/2 + bein_width/2 + 0.003} -0.01" rpy="0 0 0"/> 
     </joint>
 
@@ -302,7 +302,7 @@
         <parent link="heck_l_bein_link"/>
         <child link="heck_l_fuss_link"/>
         <axis xyz="0 1 0"/>
-        <limit lower="${-pi/4}" upper="${pi/4}" velocity="50.0" effort="1000.0"/>
+        <limit lower="${-pi}" upper="${pi}" velocity="50.0" effort="1000.0"/>
         <origin xyz="0.0 0.0 -0.107" rpy="0 0 0"/> 
     </joint>
 

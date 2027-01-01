@@ -19,16 +19,16 @@
         
         <joint name="rf_upper_leg">
             <command_interface name="position">
-                <param name="min">${-PI/4}</param>
-                <param name="max">${PI/4}</param>
+                <param name="min">${-PI}</param>
+                <param name="max">${PI}</param>
             </command_interface>
             <state_interface name="position" />
         </joint>
 
         <joint name="rf_lower_leg">
             <command_interface name="position">
-                <param name="min">${-PI/4}</param>
-                <param name="max">${PI/4}</param>
+                <param name="min">${-PI}</param>
+                <param name="max">${PI}</param>
             </command_interface>
             <state_interface name="position" />
         </joint>
@@ -45,16 +45,16 @@
         
         <joint name="lf_upper_leg">
             <command_interface name="position">
-                <param name="min">${-PI/4}</param>
-                <param name="max">${PI/4}</param>
+                <param name="min">${-PI}</param>
+                <param name="max">${PI}</param>
             </command_interface>
             <state_interface name="position" />
         </joint>
 
         <joint name="lf_lower_leg">
             <command_interface name="position">
-                <param name="min">${-PI/4}</param>
-                <param name="max">${PI/4}</param>
+                <param name="min">${-PI}</param>
+                <param name="max">${PI}</param>
             </command_interface>
             <state_interface name="position" />
         </joint>
@@ -71,16 +71,16 @@
         
         <joint name="rh_upper_leg">
             <command_interface name="position">
-                <param name="min">${-PI/4}</param>
-                <param name="max">${PI/4}</param>
+                <param name="min">${-PI}</param>
+                <param name="max">${PI}</param>
             </command_interface>
             <state_interface name="position" />
         </joint>
 
         <joint name="rh_lower_leg">
             <command_interface name="position">
-                <param name="min">${-PI/4}</param>
-                <param name="max">${PI/4}</param>
+                <param name="min">${-PI}</param>
+                <param name="max">${PI}</param>
             </command_interface>
             <state_interface name="position" />
         </joint>
@@ -97,16 +97,16 @@
         
         <joint name="lh_upper_leg">
             <command_interface name="position">
-                <param name="min">${-PI/4}</param>
-                <param name="max">${PI/4}</param>
+                <param name="min">${-PI}</param>
+                <param name="max">${PI}</param>
             </command_interface>
             <state_interface name="position" />
         </joint>
 
         <joint name="lh_lower_leg">
             <command_interface name="position">
-                <param name="min">${-PI/4}</param>
-                <param name="max">${PI/4}</param>
+                <param name="min">${-PI}</param>
+                <param name="max">${PI}</param>
             </command_interface>
             <state_interface name="position" />
         </joint>
