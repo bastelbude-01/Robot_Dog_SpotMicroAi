@@ -2,73 +2,73 @@ default_velocity_scaling_factor: 0.1
 default_acceleration_scaling_factor: 0.1
 
 joint_limits:
-  - joint_0:
+  - rf_hip:
     has_velocity_limits: true
     max_velocity: 10.0
     max_acceleration_limits: false
     max_acceleration: 0.0
 
-  - joint_1:
+  - rf_upper_leg:
     has_velocity_limits: true
     max_velocity: 10.0
     max_acceleration_limits: false
     max_acceleration: 0.0
 
-  - joint_2:
+  - rf_lower_leg:
     has_velocity_limits: true
     max_velocity: 10.0
     max_acceleration_limits: false
     max_acceleration: 0.0
 
-  - joint_3:
+  - lf_hip:
     has_velocity_limits: true
     max_velocity: 10.0
     max_acceleration_limits: false
     max_acceleration: 0.0
 
-  - joint_4:
+  - lf_upper_leg:
     has_velocity_limits: true
     max_velocity: 10.0
     max_acceleration_limits: false
     max_acceleration: 0.0
 
-  - joint_5:
+  - lf_lower_leg:
     has_velocity_limits: true
     max_velocity: 10.0
     max_acceleration_limits: false
     max_acceleration: 0.0
 
-  - joint_6:
+  - rh_hip:
     has_velocity_limits: true
     max_velocity: 10.0
     max_acceleration_limits: false
     max_acceleration: 0.0
 
-  - joint_7:
+  - rh_upper_leg:
     has_velocity_limits: true
     max_velocity: 10.0
     max_acceleration_limits: false
     max_acceleration: 0.0
 
-  - joint_8:
+  - rh_lower_leg:
     has_velocity_limits: true
     max_velocity: 10.0
     max_acceleration_limits: false
     max_acceleration: 0.0
 
-  - joint_9:
+  - lh_hip:
     has_velocity_limits: true
     max_velocity: 10.0
     max_acceleration_limits: false
     max_acceleration: 0.0
 
-  - joint_10:
+  - lh_upper_leg:
     has_velocity_limits: true
     max_velocity: 10.0
     max_acceleration_limits: false
     max_acceleration: 0.0
 
-  - joint_11:
+  - lh_lower_leg:
     has_velocity_limits: true
     max_velocity: 10.0
     max_acceleration_limits: false

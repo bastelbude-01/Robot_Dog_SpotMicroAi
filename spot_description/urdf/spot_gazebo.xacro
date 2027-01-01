@@ -4,19 +4,19 @@
     <gazebo>
         <plugin name="joint_state_publisher_controller"
                 filename="libgazebo_ros_joint_state_publisher.so">
-            <update_rate>10</update_rate>
-            <joint_name>joint_0</joint_name>
-            <joint_name>joint_1</joint_name>
-            <joint_name>joint_2</joint_name>
-            <joint_name>joint_3</joint_name>
-            <joint_name>joint_4</joint_name>
-            <joint_name>joint_5</joint_name>
-            <joint_name>joint_6</joint_name>
-            <joint_name>joint_7</joint_name>
-            <joint_name>joint_8</joint_name>
-            <joint_name>joint_9</joint_name>
-            <joint_name>joint_10</joint_name>
-            <joint_name>joint_11</joint_name>
+            <update_rate>50</update_rate>
+            <joint_name>rf_hip</joint_name>
+            <joint_name>rf_upper_leg</joint_name>
+            <joint_name>rf_lower_leg</joint_name>
+            <joint_name>lf_hip</joint_name>
+            <joint_name>lf_upper_leg</joint_name>
+            <joint_name>lf_lower_leg</joint_name>
+            <joint_name>rh_hip</joint_name>
+            <joint_name>rh_upper_leg</joint_name>
+            <joint_name>rh_lower_leg</joint_name>
+            <joint_name>lh_hip</joint_name>
+            <joint_name>lh_upper_leg</joint_name>
+            <joint_name>lh_lower_leg</joint_name>
         </plugin>
     </gazebo>
 
